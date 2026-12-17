@@ -88,7 +88,7 @@ I specialize in end-to-end architecture - from business discovery and measurable
 ### 🤖 AI & LLM Engineering
 **Core Platforms**
 - Microsoft Foundry  
-- Azure OpenAI (GPT-5)  
+- Azure OpenAI, 
 - Azure AI Search  
 - Azure Cognitive Services  
 - Azure Machine Learning  
@@ -122,7 +122,16 @@ I specialize in end-to-end architecture - from business discovery and measurable
 - Azure Synapse Analytics · Data Factory · Databricks  
 - Azure SQL · Cosmos DB · Blob Storage  
 - Event Hub · Service Bus · Event Grid  
+### AI Model Landscape · 2026
 
+| Provider | April | August | October | December 10 | Image generation · December | Embeddings |
+|---|---|---|---|---|---|---|
+| OpenAI | GPT‑5.5 | GPT‑5.6 Sol | GPT‑6.1 Sol | GPT‑6.2 Astra / Sol | GPT Image 2.6 | `text-embedding-3-small` / `large` |
+| Anthropic | Claude Opus 4.7 | Claude Opus 5 | Claude Opus / Sonnet 5.5 | Claude Opus / Sonnet 5.5 | — | — |
+| Google | Gemini 3.1 Pro | Gemini 3.7 Flash | Gemini 4 Argon | Gemini 4 Carbon / Hydrogen | Nano Banana 3 | Gemini Embedding 2 |
+| Mistral AI | Mistral Medium 3.5 | Mistral Medium 3.5 | Mistral Large 4 | Mistral Large 4 | FLUX via Le Chat (Black Forest Labs) | Mistral Embed, Codestral Embed, Clipstral |
+
+**Coding · December:** GPT‑6.2 Astra / Sol · Claude Opus / Sonnet 5.5 · Gemini 4 Carbon / Hydrogen · Mistral Large 4
 **Microsoft 365 & Productivity Stack**
 - SharePoint Online · OneDrive for Business  
 - SharePoint Framework (SPFx)  
