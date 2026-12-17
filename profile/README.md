@@ -124,12 +124,7 @@ I specialize in end-to-end architecture - from business discovery and measurable
 - Event Hub · Service Bus · Event Grid  
 ### AI Model Landscape · 2026
 
-| Provider | April | August | October | December 10 | Image generation · December | Embeddings |
-|---|---|---|---|---|---|---|
-| OpenAI | GPT‑5.5 | GPT‑5.6 Sol | GPT‑6.1 Sol | GPT‑6.2 Astra / Sol | GPT Image 2.6 | `text-embedding-3-small` / `large` |
-| Anthropic | Claude Opus 4.7 | Claude Opus 5 | Claude Opus / Sonnet 5.5 | Claude Opus / Sonnet 5.5 | — | — |
-| Google | Gemini 3.1 Pro | Gemini 3.7 Flash | Gemini 4 Argon | Gemini 4 Carbon / Hydrogen | Nano Banana 3 | Gemini Embedding 2 |
-| Mistral AI | Mistral Medium 3.5 | Mistral Medium 3.5 | Mistral Large 4 | Mistral Large 4 | FLUX via Le Chat (Black Forest Labs) | Mistral Embed, Codestral Embed, Clipstral |
+**AI Models:** OpenAI (GPT‑6.2 Astra, GPT‑6.2 Sol, GPT Image 2.6, text-embedding-3), Anthropic (Claude Opus 5.5, Claude Sonnet 5.5), Google (Gemini 4 Carbon, Gemini 4 Hydrogen, Nano Banana 3, Gemini Embedding 2), Mistral AI (Mistral Large 4, Mistral Medium 3.5, Mistral Embed, Codestral Embed, Clipstral)
 
 **Coding · December:** GPT‑6.2 Astra / Sol · Claude Opus / Sonnet 5.5 · Gemini 4 Carbon / Hydrogen · Mistral Large 4
 **Microsoft 365 & Productivity Stack**
