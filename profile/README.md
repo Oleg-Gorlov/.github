@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Oleg Gorlov  
-### Senior Solutions Architect | Enterprise & AI Architect  
+### Principal AI Solutions Architect | Forward Deployed Engineer 
 
 **Microsoft Certified:**  
-Azure Solutions Architect Expert · Azure AI Engineer Associate · Azure Data Engineer Associate · Azure Developer Associate  
+Azure Solutions Architect Expert · Azure AI Apps and Agents Developer Associate · Azure AI Engineer Associate · Azure Data Engineer Associate · Azure Developer Associate  
 
 ---
 
@@ -12,10 +12,15 @@ Azure Solutions Architect Expert · Azure AI Engineer Associate · Azure Data En
 
 ## 🚀 About Me
 
-Senior Solution Architect / Senior Application Architect / Senior Technical Architect with **10+ years of experience** designing, implementing, and optimizing **enterprise-scale cloud, data, and AI solutions**.
+Principal AI Solutions Architect / Senior Solution Architect / Senior Application Architect / Senior Technical Architect with **10+ years of experience** designing, implementing, and optimizing **enterprise-scale cloud, data, and AI solutions** and AI platforms for healthcare, public-sector, and enterprise environments. Hands-on expertise across Microsoft Foundry, Foundry Agent Service, Azure OpenAI, Azure AI Search, Microsoft 365 Copilot extensibility, Copilot Studio, Microsoft Fabric, Azure Machine Learning, LangChain, LangGraph, Semantic Kernel, and Microsoft Graph. Proven ability to translate complex business requirements into production-grade architectures, lead MVP definition and modernization roadmaps, establish architecture governance and observability, and guide engineering teams delivering enterprise RAG, agentic workflows, cloud-native integrations, and governed data platforms. Experienced in regulated environments requiring Zero Trust, HIPAA, PHIPA, GDPR, security-by-design, auditability, and Responsible AI controls.
 
 I specialize in **Azure and AWS**, with deep expertise in **big data architectures, real-time analytics, AI/LLM platforms, software architecture & design patterns, and enterprise architecture frameworks**.  
 My work focuses on **modernizing legacy systems**, **building intelligent cloud-native platforms**, and **delivering measurable business outcomes** through technology.
+I am strongest as an Azure AI / Enterprise Solutions Architect, combining hands-on Azure delivery with cross-cloud architectural awareness. I can assess AWS and Google Cloud alternatives and trade-offs at the architecture level; Azure is my primary implementation platform.
+
+I focus on Principal / Senior AI Solutions Architect roles  -  Agentic AI, Azure-first, framework-agnostic. My background spans enterprise cloud, data, integration, and AI architecture, including a Microsoft SME engagement contributing to Agentic AI certification development.
+
+I specialize in end-to-end architecture - from business discovery and measurable outcomes through solution design, delivery governance, and operational readiness.
 
 ---
 
@@ -39,6 +44,11 @@ My work focuses on **modernizing legacy systems**, **building intelligent cloud-
 ---
 
 ## 🌟 Key Achievements
+
+### Production-Grade Agentic AI
+ - Contributed as a Microsoft Subject Matter Expert to enterprise Agentic AI certification development, defining  advanced and expert-level architecture and implementation domains spanning Microsoft Foundry, Copilot Studio, Azure AI Search, Azure Machine Learning, multi-agent systems, and Responsible AI.
+   
+---
 
 ### Azure ML Service Integration for Real-Time Analytics
 - Designed a distributed analytics platform using **Azure Machine Learning, Event Hub, and Synapse Analytics**  
