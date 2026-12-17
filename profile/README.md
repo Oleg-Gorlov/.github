@@ -144,6 +144,7 @@ My work focuses on **modernizing legacy systems**, **building intelligent cloud-
  - **The Open Group Certified:** OGEA-103: TOGAF® 10 Enterprise Architecture Practitioner
  - **Microsoft Certified:** Azure Solutions Architect Expert
  - **Microsoft Certified:** AZ-305: Designing Microsoft Azure Infrastructure Solutions
+ - **Microsoft Certified:** AI-103: Azure AI Apps and Agents Developer Associate
  - **Microsoft Certified:** AI-102: Azure AI Engineer Associate 
  - **Microsoft Certified:** AZ-104: Azure Administrator Associate
  - **Microsoft Certified:** AZ-204: Azure Developer Associate
